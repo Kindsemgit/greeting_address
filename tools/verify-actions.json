@@ -1,0 +1,23 @@
+[
+  { "type": "click", "selector": ".hero [data-slideshow-start]" },
+  { "type": "assert", "selector": "[data-slideshow]", "property": "class", "equals": "slideshow is-open" },
+  { "type": "assert", "selector": ".slideshow__promo-lead", "property": "text", "equals": "Здесь могут быть ваши фотографии и поздравительные открытки. Принимаем заказы." },
+  { "type": "assert", "selector": ".slideshow__close", "property": "aria-label", "equals": "Закрыть слайд-шоу" },
+  { "type": "click", "selector": "[data-slideshow-close]" },
+  { "type": "assert", "selector": "[data-slideshow]", "property": "class", "equals": "slideshow" },
+  { "type": "fill", "selector": "#to", "value": "Иван" },
+  { "type": "fill", "selector": "#from", "value": "Мария" },
+  { "type": "focus", "selector": "#from" },
+  { "type": "key", "key": "Enter" },
+  { "type": "assert", "selector": "[data-salute]", "property": "text", "equals": "С Новым годом, Иван!" },
+  { "type": "assert", "selector": "[data-sign]", "property": "text", "equals": "С теплом, Мария!" },
+  { "type": "assert", "selector": "[data-status]", "property": "text", "equals": "Готово! Поздравление теперь личное." },
+  { "type": "click", "selector": "[data-firework-launch]" },
+  { "type": "click", "selector": "[data-music]" },
+  { "type": "assert", "selector": "[data-music]", "property": "aria-pressed", "equals": "true" },
+  { "type": "click", "selector": ".finale [data-slideshow-start]" },
+  { "type": "assert", "selector": "[data-slideshow]", "property": "class", "equals": "slideshow is-open" },
+  { "type": "click", "selector": "[data-slideshow-close]" },
+  { "type": "assert", "selector": "[data-slideshow]", "property": "aria-hidden", "equals": "true" },
+  { "type": "assert", "selector": ".studio__title", "property": "text", "equals": "KingSem Studio" }
+]

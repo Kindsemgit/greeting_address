@@ -1,0 +1,137 @@
+/* Планшет: шире 640px */
+@media (min-width: 640px) {
+  .hero {
+    padding: 148px 28px 156px;
+  }
+
+  .hero__inner {
+    gap: 20px;
+  }
+
+  .wishes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .personalize {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .personalize__title,
+  .personalize__actions,
+  .personalize__status {
+    grid-column: 1 / -1;
+  }
+
+  .car {
+    width: 236px;
+  }
+}
+
+/* Десктоп: шире 960px */
+@media (min-width: 960px) {
+  .hero {
+    padding: max(208px, 12vw) 40px 170px;
+  }
+
+  .hero__inner {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: var(--space-7);
+    align-items: center;
+  }
+
+  .hero__tree {
+    justify-content: flex-end;
+    margin-top: 0;
+  }
+
+  .tree {
+    width: min(100%, 400px);
+  }
+
+  .hero__moon {
+    top: 132px;
+    right: 14%;
+  }
+
+  .plane {
+    top: 23%;
+  }
+
+  .plane--reverse {
+    top: 40%;
+  }
+
+  .hero__ground {
+    height: 140px;
+  }
+
+  .hero__road {
+    height: 72px;
+  }
+
+  .car {
+    bottom: 20px;
+    width: 272px;
+  }
+
+  .section {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .wishes__text {
+    font-size: 0.98rem;
+  }
+}
+
+/* Пользователю не нужна анимация: останавливаем декор, оставляем статичную сцену */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero__aurora-blob,
+  .hero__moon,
+  .star,
+  .garland__bulb,
+  .side-burst,
+  .side-burst__dots,
+  .plane,
+  .plane--reverse,
+  .plane__light,
+  .satellite,
+  .satellite__light,
+  .tree__star,
+  .tree__bulb,
+  .ornament,
+  .hero__road::after,
+  .car,
+  .car__wheel,
+  .ornaments-row__item,
+  .slideshow__mist-blob,
+  .slideshow__fir,
+  .slideshow__guests,
+  .slideshow__fir-star,
+  .slideshow__fir-bulbs circle {
+    animation: none;
+  }
+
+  .plane,
+  .plane--reverse,
+  .satellite {
+    opacity: 0;
+  }
+
+  .car {
+    transform: translateX(8vw);
+  }
+
+  .star {
+    opacity: 0.7;
+  }
+
+  .slideshow,
+  .slideshow__photo {
+    transition: none;
+  }
+}
